@@ -14,9 +14,9 @@
     "server_test": "cd backend-server && npm run test"
   },
   "devDependencies": {
-    "concurrently": "^10.0.6",
-    "eslint": "^10.13.0",
-    "eslint-plugin-vue": "^10.12.0"
+    "concurrently": "^10.0.7",
+    "eslint": "^10.16.0",
+    "eslint-plugin-vue": "^10.12.1"
   },
   "dependencies": {
     "@mdi/font": "^7.4.47"
