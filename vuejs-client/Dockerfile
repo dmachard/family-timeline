@@ -1,5 +1,5 @@
 # Build stage
-FROM node:26.13.1 AS build
+FROM node:26.15.1 AS build
 
 # Upgrade npm to latest version
 RUN npm install -g npm@latest
@@ -20,7 +20,7 @@ COPY . .
 RUN npm run build
 
 # Production stage
-FROM nginx:1.31.10-alpine
+FROM nginx:1.31.11-alpine
 
 # Copy built files from the build stage to Nginx's directory
 COPY --from=build /app/dist /usr/share/nginx/html
