@@ -1,5 +1,5 @@
 # Use the official Node.js image as a base
-FROM node:26.13.1
+FROM node:26.15.1
 
 # Upgrade npm to latest version
 RUN npm install -g npm@latest
